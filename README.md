@@ -4,6 +4,7 @@
 [![codecov](https://codecov.io/gh/James-02/bio-reservoir/branch/main/graph/badge.svg)](https://codecov.io/gh/James-02/bio-reservoir)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.12-blue.svg)](pyproject.toml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23436887.svg)](https://doi.org/10.5281/zenodo.23436887)
 
 A framework for reservoir computing with simulated bacterial colonies. Each colony carries
 a genetic clock, a quorum-sensing oscillator modelled by delay differential equations. A
@@ -382,6 +383,13 @@ python -m optimization.collect --host host1 --study my-study
 | `tests/` | Unit and integration tests (`pytest`) |
 
 See the [CHANGELOG](CHANGELOG.md) for what changed in each version.
+
+## Citing
+
+Each release is archived on Zenodo. To cite the code, use
+[10.5281/zenodo.23436887](https://doi.org/10.5281/zenodo.23436887), which always points to
+the latest release; that page lists the DOI of each version. [CITATION.cff](CITATION.cff)
+holds the same details, and GitHub's "Cite this repository" reads it.
 
 ## Acknowledgements
 

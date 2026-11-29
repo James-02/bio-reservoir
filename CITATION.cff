@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "bio-reservoir: reservoir computing with simulated quorum-sensing genetic oscillators"
+abstract: >-
+  A framework for reservoir computing with simulated bacterial colonies. Each colony carries
+  a quorum-sensing genetic oscillator modelled by delay differential equations; a time series
+  drives the colonies, their response is measured, and a simple classifier is trained on the
+  measurements.
+authors:
+  - family-names: Newsome
+    given-names: James
+    orcid: "https://orcid.org/0009-0005-3262-6440"
+version: "0.3.1"
+date-released: "2026-11-29"
+license: MIT
+repository-code: "https://github.com/James-02/bio-reservoir"
+doi: 10.5281/zenodo.23436887
+keywords:
+  - reservoir computing
+  - genetic oscillators
+  - quorum sensing
+  - synthetic biology
+  - ECG classification
