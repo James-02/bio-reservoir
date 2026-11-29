@@ -5,7 +5,12 @@ Notable changes to this project. The format follows
 Each entry is marked **[science]** if it changes a reported number, or
 **[engineering]** if it does not.
 
-## [Unreleased]
+## [0.3.1] - 2026-11-29
+
+- [engineering] `CITATION.cff` and a Citing section in the README, with the DOI of the
+  archived releases; the package version now follows the release (0.3 still read 0.2.1).
+
+## [0.3] - 2026-11-25
 
 ### Added
 
